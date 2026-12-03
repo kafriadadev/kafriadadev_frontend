@@ -80,6 +80,72 @@
   code, kbd, samp { font-family: var(--font-mono); }
 }
 
+/* First visit only: rendered after hydration, so server HTML stays untouched. */
+.first-visit-preloader {
+  --preloader-green: var(--pitch);
+  --preloader-red: var(--kit-red);
+  --preloader-black: var(--text);
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: env(safe-area-inset-top, 0px) 16px env(safe-area-inset-bottom, 0px);
+  background: var(--bg);
+  color: var(--text);
+  opacity: 1;
+  transition: opacity .6s ease;
+}
+
+.first-visit-preloader.is-visible { display: flex; }
+.first-visit-preloader.is-exiting { opacity: 0; pointer-events: none; }
+
+.first-visit-preloader__logo {
+  width: min(38vw, 180px);
+  height: auto;
+  overflow: visible;
+}
+
+.first-visit-preloader__shape {
+  fill-opacity: 0;
+  opacity: 0;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.first-visit-preloader__shape--green { fill: var(--preloader-green); stroke: var(--preloader-green); }
+.first-visit-preloader__shape--red { fill: var(--preloader-red); stroke: var(--preloader-red); }
+.first-visit-preloader__shape--black { fill: var(--preloader-black); stroke: var(--preloader-black); }
+
+.first-visit-preloader.is-playing .first-visit-preloader__shape {
+  animation:
+    kafriada-preloader-draw .9s cubic-bezier(.65, 0, .35, 1) var(--draw-delay) forwards,
+    kafriada-preloader-fill .5s ease calc(var(--draw-delay) + .9s) forwards;
+}
+
+@keyframes kafriada-preloader-draw {
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+
+@keyframes kafriada-preloader-fill {
+  to { fill-opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .first-visit-preloader { transition: none; }
+  .first-visit-preloader__shape {
+    opacity: 1;
+    fill-opacity: 1;
+    stroke-dashoffset: 0;
+    animation: none !important;
+  }
+}
+
 /* -- Signed-in screens -------------------------------------------------------
  * The top bar reads no cookie, so cached pages stay cached. A signed-in screen
  * marks itself with data-signed-in, and the public calls to action (Register
