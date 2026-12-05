@@ -13,6 +13,7 @@ import "@fontsource-variable/outfit";
 import "@fontsource-variable/inter";
 import "./globals.css";
 import "@/styles/profiles.css";
+import "@/styles/core.css";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("meta");

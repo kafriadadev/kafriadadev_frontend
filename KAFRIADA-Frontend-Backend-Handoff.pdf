@@ -1,0 +1,271 @@
+%PDF-1.4
+%KAFRIADA
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 1707 >>
+stream
+0.97 0.99 0.97 rg 0 0 612 792 re f
+0.07 0.22 0.12 rg 0 425 612 367 re f
+0.10 0.39 0.20 rg 0 0 612 8 re f
+BT /F2 10 Tf 0.55 0.84 0.61 rg 1 0 0 1 54 730 Tm (KAFRIADA) Tj ET
+BT /F2 8 Tf 0.78 0.86 0.80 rg 1 0 0 1 54 704 Tm (V04 FRONTEND / API HANDOFF) Tj ET
+BT /F2 9 Tf 0.55 0.84 0.61 rg 1 0 0 1 54 628 Tm (IMPLEMENTATION NOTES) Tj ET
+BT /F2 34 Tf 1 1 1 rg 1 0 0 1 54 582 Tm (Frontend UI/UX) Tj ET
+BT /F2 28 Tf 1 1 1 rg 1 0 0 1 54 540 Tm (and backend contracts) Tj ET
+BT /F1 12 Tf 0.85 0.90 0.86 rg 1 0 0 1 54 495 Tm (A detailed handoff for the KAFRIADA backend engineer: screens and) Tj ET
+BT /F1 12 Tf 0.85 0.90 0.86 rg 1 0 0 1 54 476 Tm (interactions implemented, existing API flows to preserve, and the) Tj ET
+BT /F1 12 Tf 0.85 0.90 0.86 rg 1 0 0 1 54 457 Tm (confirmed contracts needed for live data.) Tj ET
+0.77 0.84 0.79 rg 54 328 504 1 re f
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 300 Tm (PREPARED FOR) Tj ET
+BT /F2 13 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 280 Tm (KAFRIADA backend engineer) Tj ET
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 242 Tm (DATE) Tj ET
+BT /F1 11 Tf 0.20 0.25 0.22 rg 1 0 0 1 54 222 Tm (5 December 2026) Tj ET
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 170 Tm (INTEGRATION PRINCIPLE) Tj ET
+BT /F1 11 Tf 0.20 0.25 0.22 rg 1 0 0 1 54 148 Tm (Keep the existing server-side API client, session handling, authorization rules, and) Tj ET
+BT /F1 11 Tf 0.20 0.25 0.22 rg 1 0 0 1 54 131 Tm (backend workflow. Add only confirmed endpoint contracts; keep unconnected screens) Tj ET
+BT /F1 11 Tf 0.20 0.25 0.22 rg 1 0 0 1 54 114 Tm (clearly marked as preview data.) Tj ET
+BT /F1 8 Tf 0.42 0.48 0.43 rg 1 0 0 1 54 62 Tm (Prepared from the current frontend repository and CORE integration notes.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4411 >>
+stream
+0.985 0.99 0.985 rg 0 0 612 792 re f
+0.10 0.39 0.20 rg 0 0 612 8 re f
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 730 Tm (01 / DELIVERED UI) Tj ET
+BT /F2 22 Tf 0.07 0.19 0.11 rg 1 0 0 1 54 698 Tm (Frontend screens and interactions) Tj ET
+0.12 0.46 0.24 rg 54 681 48 3 re f
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 650 Tm (Platform and shell) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 630 Tm (KAFRIADA is a Next.js web frontend with responsive mobile layouts. CORE provides Home, Club,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 616 Tm (Profile, Community, and Market tabs; a role switch; scroll-aware top bar; unread notification) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 602 Tm (state; and a safe-area aware floating tab bar. The public site header uses a reusable mobile) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 588 Tm (side drawer with Escape, backdrop close, focus handling, and scroll lock.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 561 Tm (Discovery and profiles) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 541 Tm (Home includes a swipeable, timed hero; athlete and club search/filter; trending, match,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 527 Tm (standings, activity, and marketplace previews. /profiles provides a sport-filtered 3D profile) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 513 Tm (ring and /profiles/[id] opens the shared profile room with sport SVG backgrounds, door) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 499 Tm (transitions, pointer tilt, counters, and walk-through navigation.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 472 Tm (Athlete and club workspaces) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 452 Tm (Role screens cover athlete affiliation and fixtures; club overview and management modules;) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 438 Tm (coach planning, attendance, and private performance; organization queues and due-process) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 424 Tm (steps; and fan following/preferences. Club modules include profile/QR flip, squad formations,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 410 Tm (transfers, training, invitations, verification, reports, permissions, and settings.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 383 Tm (Community and Market) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 363 Tm (Community includes filters, search, post composer with local image preview, likes, comments,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 349 Tm (and share controls. Market includes listing filters/search, saved items, a sample basket and) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 335 Tm (review sheet, plus organization/club compose forms. No checkout or post is submitted to a live) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 321 Tm (service from these previews.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 294 Tm (Current frontend refinements) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 274 Tm (Profile shortcuts point to existing account, athlete details, verification, and profile-room) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 260 Tm (routes. Club settings include admin invitation preview, notification/security controls,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 246 Tm (support routes, and a confirmed sign-out using the existing signOutAction. Transfer review has) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 232 Tm (details and a separate confirmation step. Dashboard metrics animate unless reduced motion is) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 218 Tm (enabled.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 191 Tm (Routes and source) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 171 Tm (CORE entry /core redirects to /core/home. Tabs use /core/[tab]; role modules use) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 157 Tm (/core/club/[module]; the end card is /core/end-card. Profile rooms are /profiles and) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 143 Tm (/profiles/[id]. CORE routes currently receive CORE_PREVIEW_DATA through CoreDataSource in) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 129 Tm (coreData.ts.) Tj ET
+0.82 0.87 0.83 rg 54 42 504 1 re f
+BT /F2 7 Tf 0.42 0.48 0.43 rg 1 0 0 1 54 27 Tm (KAFRIADA  /  FRONTEND - BACKEND HANDOFF  /  5 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.42 0.48 0.43 rg 1 0 0 1 548 27 Tm (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3812 >>
+stream
+0.985 0.99 0.985 rg 0 0 612 792 re f
+0.10 0.39 0.20 rg 0 0 612 8 re f
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 730 Tm (02 / CURRENT API) Tj ET
+BT /F2 22 Tf 0.07 0.19 0.11 rg 1 0 0 1 54 698 Tm (Existing backend integration surface) Tj ET
+0.12 0.46 0.24 rg 54 681 48 3 re f
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 650 Tm (API boundary) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 630 Tm (src/lib/api.ts is the established server-side client. Its call helper centralizes URL) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 616 Tm (construction, JSON handling, timeout, and ApiError behavior. Keep API requests in server) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 602 Tm (components/actions or server-only helpers; do not move the internal key or session token into) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 588 Tm (client-side React code.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 561 Tm (Identity and account functions) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 541 Tm (Existing functions include register, signIn, signOut, getMe, send/confirm phone and email) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 527 Tm (codes, sendResetCode/resetPassword, getMyAthleteDetails/updateMyAthleteDetails, getProfile,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 513 Tm (getQrSvg, and getMyClubs/answerInvitation.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 486 Tm (Club functions) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 466 Tm (Existing functions include registerClub/signUpClub/updateClub/getClub,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 452 Tm (findPlayer/invitePlayer/removePlayer, getMyClubs/answerInvitation,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 438 Tm (getClubVerification/uploadClubDocument/startClubPayment/resubmitClubVerification, plus athlete) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 424 Tm (and club payment functions.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 397 Tm (Administration and public operations) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 377 Tm (The client also covers searchAthletes, coordinator dashboard, admin users/roles/clubs,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 363 Tm (verification/review queues and decisions, audit logs, card batches/print marking,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 349 Tm (settlement/CSV, rollout/LGA management, privacy requests, payment lookups/reversals, and) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 335 Tm (image/file helpers.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 308 Tm (Session and latency) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 288 Tm (Sessions remain opaque httpOnly cookies managed by src/lib/session.ts. Existing) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 274 Tm (private/changing API calls are uncached and use a 10-second deadline. An unreachable backend) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 260 Tm (can therefore hold an API-backed request close to that timeout. CORE preview routes currently) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 246 Tm (avoid adding such requests.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 219 Tm (Local API configuration) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 199 Tm (The example KAFRIADA_API_URL is http://127.0.0.1:8010. An earlier local diagnostic found that) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 185 Tm (port closed at that time; recheck the current backend process and .env.local value before) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 171 Tm (troubleshooting an API-dependent page.) Tj ET
+0.82 0.87 0.83 rg 54 42 504 1 re f
+BT /F2 7 Tf 0.42 0.48 0.43 rg 1 0 0 1 54 27 Tm (KAFRIADA  /  FRONTEND - BACKEND HANDOFF  /  5 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.42 0.48 0.43 rg 1 0 0 1 548 27 Tm (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2761 >>
+stream
+0.985 0.99 0.985 rg 0 0 612 792 re f
+0.10 0.39 0.20 rg 0 0 612 8 re f
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 730 Tm (03 / BACKEND COLLABORATION) Tj ET
+BT /F2 22 Tf 0.07 0.19 0.11 rg 1 0 0 1 54 698 Tm (Contracts needed for remaining features) Tj ET
+0.12 0.46 0.24 rg 54 681 48 3 re f
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 650 Tm (Community and social) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 630 Tm (Need feed filters and pagination, post detail/create/edit/delete, media upload, like/unlike,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 616 Tm (comments, share identifiers, moderation/reporting, and visibility rules by role.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 589 Tm (Marketplace and commerce) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 569 Tm (Need listing search/category/detail and seller states; listing management; contact or purchase) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 555 Tm (behavior; basket/order/checkout lifecycle; payment references; and cancellation/refund rules.) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 541 Tm (Existing payment APIs do not define marketplace orders.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 514 Tm (Transfers and approvals) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 494 Tm (Need request create/detail and incoming/outgoing/history queries; window rules; club decision;) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 480 Tm (athlete consent; governing-body decision; document review; rejection reasons; status history;) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 466 Tm (and audit semantics. Club approval is not final approval.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 439 Tm (Competition, teams, training) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 419 Tm (Need competition eligibility/registration, fixtures/results/scores/standings, team and roster) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 405 Tm (updates, formation save, session planning, attendance, and private coach-assessment) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 391 Tm (visibility.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 364 Tm (Notifications and roles) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 344 Tm (Need unread counts/list/read operations, event types, preference storage, and) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 330 Tm (server-authorized roles/scopes. The frontend role query parameter is only a preview selector,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 316 Tm (never authorization.) Tj ET
+0.82 0.87 0.83 rg 54 42 504 1 re f
+BT /F2 7 Tf 0.42 0.48 0.43 rg 1 0 0 1 54 27 Tm (KAFRIADA  /  FRONTEND - BACKEND HANDOFF  /  5 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.42 0.48 0.43 rg 1 0 0 1 548 27 Tm (4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3229 >>
+stream
+0.985 0.99 0.985 rg 0 0 612 792 re f
+0.10 0.39 0.20 rg 0 0 612 8 re f
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 730 Tm (04 / IMPLEMENTATION CONTRACT) Tj ET
+BT /F2 22 Tf 0.07 0.19 0.11 rg 1 0 0 1 54 698 Tm (Contract checklist and integration sequence) Tj ET
+0.12 0.46 0.24 rg 54 681 48 3 re f
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 650 Tm (Specify each operation) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 630 Tm (Provide HTTP method and path; request/response JSON examples; authentication/session) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 616 Tm (requirements; permitted roles and jurisdiction scope; validation and error codes;) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 602 Tm (pagination/filter/sort rules; audit behavior; idempotency; and upload limits. OpenAPI plus) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 588 Tm (realistic examples is preferred.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 561 Tm (Keep response models predictable) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 541 Tm (Each resource should have a stable id, explicit status enum, created/updated timestamps, actor) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 527 Tm (or owner reference, and clearly defined permission-sensitive fields. Define pagination \(cursor) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 513 Tm (or page, hasMore\) and the error shape once for reuse.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 486 Tm (Add the adapter in stages) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 466 Tm (1. Confirm the contract. 2. Add typed functions to src/lib/api.ts. 3. Map wire DTOs in) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 452 Tm (coreData.ts. 4. Load data in the server route/action. 5. Pass the view model to UI components.) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 438 Tm (6. Connect writes with authorization and audit behavior. 7. Remove preview labels only after) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 424 Tm (the full flow is live.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 397 Tm (Preserve security and backend ownership) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 377 Tm (Keep the API server-side and reuse the opaque httpOnly session cookie. The API remains) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 363 Tm (authoritative for permissions, role scope, final transfer decisions, payment state, and audit) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 349 Tm (logs. Never expose KAFRIADA_INTERNAL_KEY or session tokens in browser bundles.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 322 Tm (Frontend contract ownership) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 302 Tm (CoreDataSource in coreData.ts is the UI-facing model. Screen components should consume that) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 288 Tm (model, not raw API payloads. This lets the backend wire contract evolve without spreading) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 274 Tm (endpoint details through the UI.) Tj ET
+0.82 0.87 0.83 rg 54 42 504 1 re f
+BT /F2 7 Tf 0.42 0.48 0.43 rg 1 0 0 1 54 27 Tm (KAFRIADA  /  FRONTEND - BACKEND HANDOFF  /  5 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.42 0.48 0.43 rg 1 0 0 1 548 27 Tm (5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3457 >>
+stream
+0.985 0.99 0.985 rg 0 0 612 792 re f
+0.10 0.39 0.20 rg 0 0 612 8 re f
+BT /F2 8 Tf 0.12 0.46 0.24 rg 1 0 0 1 54 730 Tm (05 / IMPLEMENTATION NOTES) Tj ET
+BT /F2 22 Tf 0.07 0.19 0.11 rg 1 0 0 1 54 698 Tm (Performance, setup, and next steps) Tj ET
+0.12 0.46 0.24 rg 54 681 48 3 re f
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 650 Tm (Frontend verification) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 630 Tm (npm.cmd run typecheck passes after the latest CORE UI updates. git diff --check passes. This) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 616 Tm (handoff does not claim a browser/device acceptance run or a 60 fps Android measurement.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 589 Tm (Why some pages feel slow) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 569 Tm (Development route compilation and backend waits are separate costs. The dev script uses) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 555 Tm (Next.js Turbopack. Existing API requests have a 10-second deadline and no caching for) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 541 Tm (private/changing records. CORE fixture routes should not wait on the backend unless a future) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 527 Tm (integration explicitly loads live data.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 500 Tm (Run locally) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 480 Tm (From the repository root run npm.cmd run dev, then open http://localhost:3000/core/home.) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 466 Tm (Configure KAFRIADA_API_URL in .env.local for the local backend. Restart Next after changing) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 452 Tm (next.config.ts or the dev script. Use production build/start, not dev-server timings, for) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 438 Tm (production performance comparisons.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 411 Tm (Scope protection) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 391 Tm (This work is frontend UI and API-boundary preparation. No backend source, database schema,) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 377 Tm (endpoint behavior, or authorization policy was changed. The existing sign-out UI uses) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 363 Tm (signOutAction; other CORE actions stay in local preview state until APIs exist.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 336 Tm (Backend engineer action) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 316 Tm (Please return the endpoint contracts and confirm which feature to wire first. The frontend can) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 302 Tm (then implement a single typed server-side adapter and replace that feature's fixture records) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 288 Tm (without changing screen components or the existing account flow.) Tj ET
+BT /F2 12 Tf 0.08 0.25 0.13 rg 1 0 0 1 54 261 Tm (Repository references) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 241 Tm (src/lib/api.ts | src/lib/session.ts | src/components/core/CoreWorkspace.tsx |) Tj ET
+BT /F1 9.5 Tf 0.18 0.23 0.20 rg 1 0 0 1 54 227 Tm (src/components/core/coreData.ts | src/components/core/README.md | src/app/core/) Tj ET
+0.82 0.87 0.83 rg 54 42 504 1 re f
+BT /F2 7 Tf 0.42 0.48 0.43 rg 1 0 0 1 54 27 Tm (KAFRIADA  /  FRONTEND - BACKEND HANDOFF  /  5 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.42 0.48 0.43 rg 1 0 0 1 548 27 Tm (6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000019 00000 n 
+0000000068 00000 n 
+0000000159 00000 n 
+0000000256 00000 n 
+0000000358 00000 n 
+0000002117 00000 n 
+0000002253 00000 n 
+0000006716 00000 n 
+0000006852 00000 n 
+0000010716 00000 n 
+0000010853 00000 n 
+0000013667 00000 n 
+0000013805 00000 n 
+0000017087 00000 n 
+0000017225 00000 n 
+0000020735 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+20873
+%%EOF

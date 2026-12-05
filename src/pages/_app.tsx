@@ -2,6 +2,7 @@ import type { AppProps } from "next/app";
 import { fontRootCss } from "@/app/fonts";
 import { HydrationReady } from "@/components/ui/HydrationReady";
 import "@/app/globals.css";
+import "@/styles/home.css";
 
 /**
  * The Pages Router exists for one reason: a page here can ship zero
