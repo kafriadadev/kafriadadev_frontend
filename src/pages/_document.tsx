@@ -12,8 +12,6 @@ export default function Document() {
         <Main />
         {/* Renders nothing on pages with unstable_runtimeJS: false. */}
         <NextScript />
-        {/* Outside #__next so this optional script cannot mutate React's tree. */}
-        <script src="/first-visit-preloader.js" defer />
       </body>
     </Html>
   );

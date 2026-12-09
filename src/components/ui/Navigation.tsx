@@ -1,7 +1,8 @@
 import { Logo } from "@/components/brand/Logo";
+import { IconMenu2 } from "@/components/icons";
 import { cn } from "@/lib/cn";
 import { buttonClass } from "./Button";
-import { MobileNavDrawer } from "./MobileNavDrawer";
+import { Sheet } from "./Overlay";
 
 export type NavItem = { href: string; label: string; icon?: React.ReactNode; publicOnly?: boolean };
 
@@ -47,13 +48,33 @@ export function TopBar({
             </a>
           </span>
         ) : null}
-        <MobileNavDrawer
-          links={links}
-          action={action}
+        <Sheet
+          className="md:hidden"
+          trigger={
+            <>
+              <IconMenu2 aria-hidden="true" />
+              <span>{menu.label}</span>
+            </>
+          }
           title={menu.title}
-          label={menu.label}
           closeLabel={menu.close}
-        />
+        >
+          <ul className="space-y-1">
+            {links.map((l) => (
+              <li key={l.href} data-public-only={l.publicOnly ? "" : undefined}>
+                <a href={l.href} className="flex min-h-12 items-center gap-3 rounded-card px-3 text-md font-bold text-text no-underline hover:bg-surface-2">
+                  {l.icon}
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          {action ? (
+            <a href={action.href} data-public-only="" className={buttonClass({ size: "lg", block: true, className: "mt-4" })}>
+              {action.label}
+            </a>
+          ) : null}
+        </Sheet>
       </div>
     </header>
   );

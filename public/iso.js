@@ -57,12 +57,9 @@
   function run() {
     Array.prototype.forEach.call(document.querySelectorAll("svg.iso"), wire);
   }
-  function start() {
-    run();
-    // Client-side navigation brings new figures without a page load.
-    var later;
-    if ("MutationObserver" in window) new MutationObserver(function () { clearTimeout(later); later = setTimeout(run, 120); }).observe(document.documentElement, { childList: true, subtree: true });
-  }
-  if (window.__kafriadaHydrated) start();
-  else window.addEventListener("kafriada:hydrated", start, { once: true });
+  if (document.readyState === "loading") addEventListener("DOMContentLoaded", run);
+  else run();
+  // Client-side navigation brings new figures without a page load.
+  var later;
+  if ("MutationObserver" in window) new MutationObserver(function () { clearTimeout(later); later = setTimeout(run, 120); }).observe(document.documentElement, { childList: true, subtree: true });
 })();
